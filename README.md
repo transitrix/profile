@@ -1,19 +1,16 @@
-# Profile
+## Transitrix
 
-Welcome to the profile repository!
+Open methodology and tooling for enterprise architecture as a decision discipline.
 
-## Overview
+Most "EA" practice is documentation. Transitrix treats enterprise architecture as a way to frame decisions, surface trade-offs, and design the target state — and provides practitioners with the notation, tooling, and methodology to do that.
 
-This repository contains profile information and configuration.
+### What's here
 
-## Getting Started
+- **[methodology](https://github.com/transitrix/methodology)** — canonical specification of Transitrix notations (BPMN, Goals, FGCA, Activities, Products, Applications, and more).
+- **[transitrix-studio](https://github.com/transitrix/transitrix-studio)** — VS Code extension that previews Transitrix notations from YAML sources. [Install on the Marketplace](https://marketplace.visualstudio.com/publishers/transitrix).
 
-To get started, explore the files in this repository and refer to the documentation for more details.
+More notation modules and the Transitrix DSM (Enterprise Architecture Management) product will surface here as they go public.
 
-## Contributing
+Founded and maintained by [Valerii Korobeinikov](https://github.com/vkgeorgia).
 
-Contributions are welcome! Please feel free to submit issues or pull requests.
-
-## License
-
-See LICENSE file for details.
+**Learn more:** [transitrix.com](https://transitrix.com)
