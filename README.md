@@ -7,7 +7,7 @@ Most "EA" practice is documentation. Transitrix treats enterprise architecture a
 ### What's here
 
 - **[methodology](https://github.com/transitrix/methodology)** — canonical specification of Transitrix notations (BPMN, Goals, FGCA, Activities, Products, Applications, and more).
-- **[transitrix-studio](https://github.com/transitrix/transitrix-studio)** — VS Code extension that previews Transitrix notations from YAML sources. [Install on the Marketplace](https://marketplace.visualstudio.com/publishers/transitrix).
+- **[transitrix-studio](https://github.com/transitrix/transitrix-studio)** — VS Code extension and IntelliJ IDEA plugin that preview Transitrix notations from YAML sources. Install: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=transitrix.transitrix-studio) · [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32282-transitrix-studio) · [Open VSX](https://open-vsx.org/extension/transitrix/transitrix-studio).
 
 More notation modules and the Transitrix DSM (Enterprise Architecture Management) product will surface here as they go public.
 
