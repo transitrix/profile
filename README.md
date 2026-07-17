@@ -1,3 +1,5 @@
+> **Superseded.** This repo does not render on github.com/transitrix (it never has — the `transitrix` account is a GitHub User, and User-account profile READMEs are read from `transitrix/transitrix`, not `transitrix/profile`, which is the Organization convention). The current profile lives at **[transitrix/transitrix](https://github.com/transitrix/transitrix)**. Kept here for history.
+
 ## Transitrix
 
 Open methodology and tooling for enterprise architecture as a decision discipline.
